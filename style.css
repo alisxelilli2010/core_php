@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px
+}
+
+input[type=text], input[type=email], input[type=password] {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px
+}
+
+button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 0;
+    background: #007BFF;
+    color: #fff
+}
+
+.nav {
+    margin-bottom: 12px
+}
+
+.small {
+    font-size: 0.9em;
+    color: #555
+}
